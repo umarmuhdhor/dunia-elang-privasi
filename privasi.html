@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi - Dunia Elang Balas</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1d2330; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  a { color: #1f5fbf; }
+</style>
+</head>
+<body>
+<h1>Kebijakan Privasi: Dunia Elang Balas</h1>
+<p>Berlaku sejak 12 Desember 2026.</p>
+
+<h2>Apa alat ini</h2>
+<p>Dunia Elang Balas adalah alat internal channel YouTube
+<a href="https://www.youtube.com/@duniaelangid">Dunia Elang</a>. Alat ini membalas komentar di video Dunia Elang
+sebagai Elang, lewat YouTube Data API resmi dari Google.</p>
+
+<h2>Data yang dipakai</h2>
+<ul>
+  <li><strong>Akun Google pemilik channel.</strong> Pemilik channel login sekali lewat OAuth Google dan memberi izin
+    <code>youtube.force-ssl</code>. Izin ini hanya dipakai untuk membaca komentar di channel Dunia Elang dan memposting
+    balasan atas nama channel itu.</li>
+  <li><strong>Komentar publik di video Dunia Elang.</strong> Alat ini membaca teks komentar, nama tampilan penulis,
+    ID komentar, dan waktu komentar. Semua ini memang terlihat publik di YouTube.</li>
+</ul>
+
+<h2>Cara data dipakai</h2>
+<ul>
+  <li>Teks komentar dipakai untuk menulis satu balasan yang sesuai dengan cerita video. Penulisan balasan dibantu model
+    AI (Claude dari Anthropic).</li>
+  <li>Daftar komentar dan balasan disimpan di komputer pemilik channel agar satu komentar tidak dibalas dua kali.</li>
+  <li>Token login disimpan hanya di komputer pemilik channel, tidak dibagikan ke pihak lain.</li>
+</ul>
+
+<h2>Yang tidak kami lakukan</h2>
+<ul>
+  <li>Kami tidak menjual data, tidak memasang iklan dari data ini, dan tidak membuat profil penonton.</li>
+  <li>Kami tidak mengakses akun YouTube orang lain. Alat ini tidak tersedia untuk umum.</li>
+  <li>Kami tidak mengirim pesan pribadi dan tidak menaruh link di balasan.</li>
+</ul>
+
+<h2>Penggunaan data API Google</h2>
+<p>Penggunaan informasi yang diterima dari API Google mematuhi
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+termasuk syarat Limited Use. Alat ini juga tunduk pada
+<a href="https://www.youtube.com/t/terms">Persyaratan Layanan YouTube</a> dan
+<a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+
+<h2>Mencabut akses</h2>
+<p>Pemilik channel bisa mencabut izin kapan saja di
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Kalau kamu ingin balasan di
+komentarmu dihapus, balas komentar itu atau hubungi channel Dunia Elang di YouTube.</p>
+
+<hr>
+<h2 id="en" lang="en">English summary</h2>
+<p lang="en">Dunia Elang Balas is an internal tool of the YouTube channel Dunia Elang. The channel owner signs in once
+with Google OAuth (scope <code>youtube.force-ssl</code>). The tool reads public comments on Dunia Elang videos (text,
+author display name, comment ID, time) and posts one reply per comment as the channel, written with the help of an AI
+model (Anthropic's Claude). Comment and reply records and the login token are stored only on the channel owner's
+computer. No data is sold, shared for ads or used to profile viewers; no other account is accessed. Use of information
+received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
+Access can be revoked at any time at myaccount.google.com/permissions.</p>
+</body>
+</html>
